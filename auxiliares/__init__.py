@@ -1,0 +1,3 @@
+from auxiliares.datos_aplicacion import nombre_aplicacion, version_aplicacion
+from auxiliares.mensajes import menu_anterior, opcion_invalida
+from auxiliares.menu import menu_superior
